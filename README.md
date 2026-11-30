@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/XIEBROxzz/ccbro/main/TVbox-sp.json
 
 57 站：28 采集 + 1 drpy + 28 csp。
 
-## LibreTV（网页 tv.chongbro.kdns.fr）
+## LibreTV
 
 绿色：
 
@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/XIEBROxzz/ccbro/main/libreTV-sp.json
 
 29 个采集，含黄果短剧。
 
-## KatelyaTV（网页 mv.chongbro.kdns.fr）
+## KatelyaTV
 
 绿色（Base58）：
 
