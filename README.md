@@ -47,14 +47,3 @@ sp（Base58）：
 ```
 https://raw.githubusercontent.com/XIEBROxzz/ccbro/main/lunatv-sub.txt
 ```
-
-## 听书
-随身听书（ssts）
-
-```
-https://raw.githubusercontent.com/XIEBROxzz/ccbro/main/ssts-tingshu-sites.js
-```
-
-```
-https://raw.githubusercontent.com/XIEBROxzz/ccbro/main/ssts-tingshu.zip
-```
