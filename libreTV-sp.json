@@ -168,6 +168,12 @@
    "api": "https://www.msnii.com/api/json.php",
    "url": "https://www.msnii.com/api/json.php",
    "isAdult": true
+  },
+  {
+   "name": "黄果短剧",
+   "api": "https://hg-cj.ccbro.workers.dev",
+   "url": "https://hg-cj.ccbro.workers.dev",
+   "isAdult": true
   }
  ],
  "sites": [
@@ -422,8 +428,17 @@
    "searchable": 1,
    "filterable": 1,
    "timeout": 15
+  },
+  {
+   "key": "nsw029",
+   "name": "黄果短剧",
+   "type": 1,
+   "api": "https://hg-cj.ccbro.workers.dev",
+   "searchable": 1,
+   "filterable": 1,
+   "timeout": 15
   }
  ],
- "version": "v2026.10.20",
- "updated": "2026-10-20 12:59 CST"
+ "version": "v2026.11.30",
+ "updated": "2026-11-30 19:09 CST"
 }
